@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Allow git config
+!.gitignore
+
+# Allow docs folder and its contents
+!docs/
+!docs/**
+
+# Explicitly ignore local-only folder
+files/
+
